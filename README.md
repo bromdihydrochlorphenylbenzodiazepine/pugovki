@@ -29,11 +29,16 @@ CPU temperature currently supports select GIGABYTE motherboards. GPU readings de
 
 ## Build
 
-FASM 1.73.35 with standard includes.
+From the repository root in Command Prompt, set the path to FASM 1.73.35 and its standard includes.
 
 ```bat
+set "FASM_HOME=C:\path\to\fasm"
+set "PATH=%FASM_HOME%;%PATH%"
+set "INCLUDE=%FASM_HOME%\INCLUDE"
 build.bat
 ```
+
+The build produces `release\pugovki.exe`. Only the tests require 64-bit Python 3.
 
 ## License
 
