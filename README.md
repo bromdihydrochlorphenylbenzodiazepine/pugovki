@@ -107,6 +107,5 @@ Lifecycle tests send simulated display, power and taskbar messages. The optional
 
 ## License
 
-The owner has not selected a license for this repository.
-
-*made for myself. shared with everyone.*
+This project is licensed under the MIT License.
+See [LICENSE](LICENSE) for details.
